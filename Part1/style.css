@@ -1,0 +1,46 @@
+input{
+    padding: 10px;
+    border: 2px solid gray;
+    border-radius: 5px;
+}
+
+ input:focus{
+    border-color: blue;
+    outline: none;
+    background-color: lightblue;
+}
+
+.btn{
+    padding: 10px 20px;
+    background-color: dodgerblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.btn:hover{
+    background-color: darkblue;
+}
+
+.search{
+    width: 250px;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+#box{
+    accent-color: lightblue;
+}
+input[type="checkbox"]:checked{
+    accent-color: red;
+}
+
+#triBox{
+    accent-color: gray;
+}
+#triBox:checked{
+    accent-color: darkblue;
+}
+#triBox:indeterminate{
+    accent-color: orange;
+}
